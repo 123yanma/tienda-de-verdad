@@ -1,0 +1,341 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f2f2f2;
+}
+
+/* HEADER */
+header {
+    background: url(principal.jpg);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 40px;
+    font-size: 8mm;
+}
+
+/* CARRITO ICONO */
+.carrito-icono {
+    cursor: pointer;
+    position: relative;
+}
+
+#contador {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: red;
+    color: white;
+    padding: 4px 7px;
+    border-radius: 50%;
+    font-size: 12px;
+}
+
+/* NAV */
+nav {
+    background: #1a1a1a;
+    text-align: center;
+    padding: 10px;
+}
+
+nav button {
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    background: #333;
+    color: white;
+    cursor: pointer;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav button:hover {
+    background: #555;
+}
+
+/* PRODUCTOS GRID */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+/* CARD */
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.02);
+}
+
+/* IMAGEN */
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* TEXTO */
+.card h3 {
+    margin: 10px 0;
+}
+
+.precio {
+    color: green;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+/* BOTÓN */
+.card button {
+    margin: 15px;
+    padding: 10px;
+    border: none;
+    background: black;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.card button:hover {
+    background: #444;
+}
+
+/* NOSOTROS */
+.nosotros {
+    background: white;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.nosotros h2 {
+    margin-bottom: 15px;
+}
+
+.info-nosotros {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.info-nosotros div {
+    width: 200px;
+}
+
+.info-nosotros i {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+/* OVERLAY */
+#overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+    display: none;
+    z-index: 999;
+}
+
+/* CARRITO */
+.carrito {
+    position: fixed;
+    top: 0;
+    right: -350px;
+    width: 320px;
+    height: 100%;
+    background: white;
+    box-shadow: -5px 0 20px rgba(0,0,0,0.2);
+    padding: 20px;
+    transition: 0.4s;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.carrito.activo {
+    right: 0;
+}
+
+/* HEADER CARRITO */
+.carrito-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* BOTÓN CERRAR */
+.cerrar {
+    cursor: pointer;
+    font-size: 20px;
+}
+
+/* LISTA */
+#lista {
+    list-style: none;
+    margin-bottom: 20px;
+}
+
+#lista li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+/* BOTÓN ELIMINAR */
+#lista button {
+    background: red;
+    border: none;
+    color: white;
+    padding: 3px 7px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* TOTAL */
+.total {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* BOTONES CARRITO */
+.botones-carrito {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-wsp {
+    background: #25D366;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-wsp:hover {
+    background: #1ebe5d;
+}
+
+.btn-vaciar {
+    background: #e74c3c;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .productos {
+        padding: 20px;
+    }
+
+    .carrito {
+        width: 100%;
+    }
+}
+/* HERO / PORTADA */
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)),
+                url("fondo.jpg"); /* CAMBIA ESTA IMAGEN */
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+}
+
+/* CONTENIDO */
+.hero-contenido {
+    animation: fadeIn 1.5s ease;
+}
+
+.hero h2 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+/* BOTÓN */
+.hero button {
+    padding: 12px 25px;
+    background: #25D366;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #1ebe5d;
+    transform: scale(1.05);
+}
+
+/* ANIMACIÓN */
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+.hero{
+    background-image: url('principal2.jpg');
+}
+.btn-wsp-nosotros {
+    display: inline-block;
+    margin-top: 10px;
+    background: #25D366;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn-wsp-nosotros:hover {
+    background: #1ebe5d;
+    transform: scale(1.05);
+}

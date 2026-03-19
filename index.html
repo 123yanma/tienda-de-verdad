@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fashion Store</title>
+
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>🛍️ Fashion Store</h1>
+
+    <div class="acciones">
+        <div class="carrito-icono" onclick="abrirCarrito()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="contador">0</span>
+        </div>
+    </div>
+</header>
+<section class="hero">
+    <div class="hero-contenido">
+        <h2>Descubre tu estilo</h2>
+        <p>Ropa y accesorios modernos al mejor precio</p>
+        <button onclick="document.getElementById('productos').scrollIntoView({behavior:'smooth'})">
+            Ver productos
+        </button>
+        <button onclick="document.getElementById('nosotros').scrollIntoView({behavior:'smooth'})">
+            Sobre nosotros
+        </button>
+    </div>
+</section>
+<!-- NAV -->
+<nav>
+    <button onclick="filtrar('todos')">Todos</button>
+    <button onclick="filtrar('ropa')">Ropa</button>
+    <button onclick="filtrar('accesorio')">Accesorios</button>
+</nav>
+
+<!-- PRODUCTOS -->
+<section class="productos" id="productos">
+
+<!-- ROPA -->
+<div class="card ropa"><img src="ropa1.jpg"><h3>Polo Oversize</h3><p class="precio">S/ 35</p><button onclick="agregarCarrito('Polo Oversize',35)">Agregar</button></div>
+<div class="card ropa"><img src="ropa2.jpg"><h3>Casaca Urbana</h3><p class="precio">S/ 80</p><button onclick="agregarCarrito('Casaca Urbana',80)">Agregar</button></div>
+<div class="card ropa"><img src="ropa3.jpg"><h3>Jeans Slim</h3><p class="precio">S/ 70</p><button onclick="agregarCarrito('Jeans Slim',70)">Agregar</button></div>
+<div class="card ropa"><img src="ropa4.jpg"><h3>Polo Deportivo</h3><p class="precio">S/ 40</p><button onclick="agregarCarrito('Polo Deportivo',40)">Agregar</button></div>
+<div class="card ropa"><img src="ropa5.jpg"><h3>Short Urbano</h3><p class="precio">S/ 30</p><button onclick="agregarCarrito('Short Urbano',30)">Agregar</button></div>
+<div class="card ropa"><img src="ropa6.jpg"><h3>Hoodie</h3><p class="precio">S/ 90</p><button onclick="agregarCarrito('Hoodie',90)">Agregar</button></div>
+<div class="card ropa"><img src="ropa7.jpg"><h3>Camisa Casual</h3><p class="precio">S/ 60</p><button onclick="agregarCarrito('Camisa',60)">Agregar</button></div>
+<div class="card ropa"><img src="ropa8.jpg"><h3>Chompa</h3><p class="precio">S/ 75</p><button onclick="agregarCarrito('Chompa',75)">Agregar</button></div>
+<div class="card ropa"><img src="ropa9.jpg"><h3>Pantalón Jogger</h3><p class="precio">S/ 65</p><button onclick="agregarCarrito('Jogger',65)">Agregar</button></div>
+<div class="card ropa"><img src="ropa10.jpg"><h3>Casaca Jeans</h3><p class="precio">S/ 95</p><button onclick="agregarCarrito('Casaca Jeans',95)">Agregar</button></div>
+<div class="card ropa"><img src="ropa11.jpg"><h3>Polo Básico</h3><p class="precio">S/ 25</p><button onclick="agregarCarrito('Polo Básico',25)">Agregar</button></div>
+<div class="card ropa"><img src="ropa12.jpg"><h3>Conjunto Deportivo</h3><p class="precio">S/ 110</p><button onclick="agregarCarrito('Conjunto',110)">Agregar</button></div>
+<div class="card ropa"><img src="ropa13.jpg"><h3>Camiseta Premium</h3><p class="precio">S/ 50</p><button onclick="agregarCarrito('Camiseta',50)">Agregar</button></div>
+<div class="card ropa"><img src="ropa14.jpg"><h3>Pantalón Cargo</h3><p class="precio">S/ 85</p><button onclick="agregarCarrito('Cargo',85)">Agregar</button></div>
+<div class="card ropa"><img src="ropa15.jpg"><h3>Blazer Casual</h3><p class="precio">S/ 120</p><button onclick="agregarCarrito('Blazer',120)">Agregar</button></div>
+
+<!-- ACCESORIOS -->
+<div class="card accesorio"><img src="acc1.jpg"><h3>Gorra</h3><p class="precio">S/ 25</p><button onclick="agregarCarrito('Gorra',25)">Agregar</button></div>
+<div class="card accesorio"><img src="acc2.jpg"><h3>Lentes de Sol</h3><p class="precio">S/ 40</p><button onclick="agregarCarrito('Lentes',40)">Agregar</button></div>
+<div class="card accesorio"><img src="acc3.jpg"><h3>Mochila</h3><p class="precio">S/ 90</p><button onclick="agregarCarrito('Mochila',90)">Agregar</button></div>
+<div class="card accesorio"><img src="acc4.jpg"><h3>Reloj</h3><p class="precio">S/ 60</p><button onclick="agregarCarrito('Reloj',60)">Agregar</button></div>
+<div class="card accesorio"><img src="acc5.jpg"><h3>Cinturón</h3><p class="precio">S/ 35</p><button onclick="agregarCarrito('Cinturón',35)">Agregar</button></div>
+<div class="card accesorio"><img src="acc6.jpg"><h3>Billetera</h3><p class="precio">S/ 45</p><button onclick="agregarCarrito('Billetera',45)">Agregar</button></div>
+<div class="card accesorio"><img src="acc7.jpg"><h3>Cadena</h3><p class="precio">S/ 30</p><button onclick="agregarCarrito('Cadena',30)">Agregar</button></div>
+<div class="card accesorio"><img src="acc8.jpg"><h3>Aretes</h3><p class="precio">S/ 20</p><button onclick="agregarCarrito('Aretes',20)">Agregar</button></div>
+<div class="card accesorio"><img src="acc9.jpg"><h3>Bolso</h3><p class="precio">S/ 70</p><button onclick="agregarCarrito('Bolso',70)">Agregar</button></div>
+<div class="card accesorio"><img src="acc10.jpg"><h3>Sombrero</h3><p class="precio">S/ 35</p><button onclick="agregarCarrito('Sombrero',35)">Agregar</button></div>
+<div class="card accesorio"><img src="acc11.jpg"><h3>Pulsera</h3><p class="precio">S/ 15</p><button onclick="agregarCarrito('Pulsera',15)">Agregar</button></div>
+<div class="card accesorio"><img src="acc12.jpg"><h3>Bufanda</h3><p class="precio">S/ 25</p><button onclick="agregarCarrito('Bufanda',25)">Agregar</button></div>
+<div class="card accesorio"><img src="acc13.jpg"><h3>Guantes</h3><p class="precio">S/ 28</p><button onclick="agregarCarrito('Guantes',28)">Agregar</button></div>
+<div class="card accesorio"><img src="acc14.jpg"><h3>Llavero</h3><p class="precio">S/ 10</p><button onclick="agregarCarrito('Llavero',10)">Agregar</button></div>
+<div class="card accesorio"><img src="acc15.jpg"><h3>Funda Celular</h3><p class="precio">S/ 20</p><button onclick="agregarCarrito('Funda',20)">Agregar</button></div>
+
+</section>
+
+<!-- NOSOTROS -->
+<section class="nosotros" id="nosotros">
+    <h2>Sobre Nosotros</h2>
+
+    <p>
+        Somos una tienda dedicada a ofrecer ropa moderna y accesorios de calidad,
+        con precios accesibles y envíos a todo el Perú.
+    </p>
+
+    <div class="info-nosotros">
+
+        <div>
+            <i class="fas fa-shipping-fast"></i>
+            <h3>Envíos rápidos</h3>
+            <p>Entregas seguras</p>
+        </div>
+
+        <div>
+    <i class="fas fa-headset"></i>
+    <h3>Atención directa</h3>
+    <p>Contáctanos por WhatsApp</p>
+
+    <a href="https://wa.me/51991186526?text=Hola,%20quiero%20más%20información%20sobre%20sus%20productos"
+       target="_blank"
+       class="btn-wsp-nosotros">
+       📲 Escribir por WhatsApp
+    </a>
+</div>
+
+        <div>
+            <i class="fas fa-star"></i>
+            <h3>Calidad garantizada</h3>
+            <p>Productos premium</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- OVERLAY (FONDO OSCURO) -->
+<div id="overlay" onclick="cerrarCarrito()"></div>
+
+<!-- CARRITO -->
+<div class="carrito" id="carrito">
+
+    <!-- BOTÓN CERRAR -->
+    <div class="carrito-header">
+        <h2>🛒 Carrito</h2>
+        <span class="cerrar" onclick="cerrarCarrito()">X</span>
+    </div>
+
+    <ul id="lista"></ul>
+
+    <p class="total">Total: S/ <span id="total">0</span></p>
+
+    <div class="botones-carrito">
+        <button class="btn-wsp" onclick="comprarWhatsApp()">📲 Comprar por WhatsApp</button>
+        <button class="btn-vaciar" onclick="vaciarCarrito()">🗑 Vaciar</button>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+     <p>Autor: Landeo Ñañez Yan Marcos</p>
+      <p>Huancayo-Junin</p>
+       <p>© 2024 Fashion Store</p>
+</footer>
+
+<script src="index.js"></script>
+
+</body>
+</html>
